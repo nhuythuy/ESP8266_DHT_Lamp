@@ -1,0 +1,9 @@
+.pio/
+.vscode/*
+!.vscode/extensions.json
+
+# Real WiFi and MQTT credentials (template: src/secrets.example.h)
+src/secrets.h
+
+# Full flash images; they contain WiFi passwords
+backup/
